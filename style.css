@@ -1,0 +1,33 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #ffffff; /* Cor de fundo opcional para ver melhor */
+}
+
+.login {
+    text-align: center;
+    padding: 20px;
+    border: 1px solid #ccc; /* Uma bordinha para dar forma à caixa */
+    border-radius: 8px;
+    background: rgb(255, 255, 255);
+}
+
+label {
+    display: block;
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+/* O seletor abaixo agora funciona para todos os 3 */
+input[id="pass"], 
+input[id="username"], 
+input[id="submit"] {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 1rem;
+    padding: 8px; /* Deixa os campos mais fáceis de clicar */
+}
