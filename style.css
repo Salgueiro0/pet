@@ -31,3 +31,20 @@ input[id="submit"] {
     margin-bottom: 1rem;
     padding: 8px; /* Deixa os campos mais fáceis de clicar */
 }
+
+.login {
+    /* Define a imagem que será usada */
+    background-image: url('fundo.png');
+
+    /* Faz a imagem cobrir a tela inteira, sem distorcer */
+    background-size: cover;
+
+    /* Centraliza a imagem */
+    background-position: center;
+
+    /* Impede que a imagem fique se repetindo (tipo azulejo) */
+    background-repeat: no-repeat;
+
+    /* Faz com que o fundo fique parado enquanto você rola a página */
+    background-attachment: fixed;
+}
